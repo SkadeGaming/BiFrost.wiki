@@ -9,3 +9,8 @@
 5. Click **OK**.
 
 The modpack will now install. Once completed, you can open it like any other modpack!
+
+## Modrinth App
+
+guide TBA
+
